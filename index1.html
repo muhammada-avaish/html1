@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HTML Tutorial - Part 1: Introduction & Basic Structure</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+  }
+  h1, h2, h3 {
+    color: #2c3e50;
+  }
+  pre {
+    background: #2d2d2d;
+    color: #000000;
+    padding: 1rem;
+    overflow-x: auto;
+    border-radius: 5px;
+    font-family: Consolas, Monaco, monospace;
+  }
+  code {
+    background: #eee;
+    padding: 2px 4px;
+    border-radius: 3px;
+  }
+  a {
+    color: #3498db;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .important {
+    background: #ffeaa7;
+    padding: 0.5rem 1rem;
+    border-left: 5px solid #fdcb6e;
+    margin: 1rem 0;
+  }
+</style>
+</head>
+<body>
+
+<h1>HTML Tutorial - Part 1: Introduction & Basic Structure</h1>
+
+<p>Welcome to the first part of this comprehensive HTML tutorial series! In this section, we'll explore the basics of HTML, understand its fundamental building blocks, and write our first simple webpage.</p>
+
+<h2>What is HTML?</h2>
+<p>HTML stands for <strong>HyperText Markup Language</strong>. It is the standard language used to create webpages. HTML describes the structure of a webpage using elements, which the browser interprets to display content.</p>
+
+<h2>The Role of HTML in Web Development</h2>
+<p>HTML provides the skeleton of a webpage. It defines elements like headings, paragraphs, images, links, forms, and other components. Without HTML, browsers wouldn't know what content to display or how it’s structured.</p>
+
+<h2>Basic HTML Document Structure</h2>
+<p>Every HTML document starts with a standard structure that tells the browser how to render the page. Here's the minimal valid HTML5 page:</p>
+
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello, World!&lt;/h1&gt;
+    &lt;p&gt;This is my first webpage.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+<h3>Explanation of the Structure</h3>
+<ul>
+  <li><code>&lt;!DOCTYPE html&gt;</code>: Declares the document type as HTML.</li>
+  <li><code>&lt;html lang="en"&gt;</code>: Root element of the page with language set to English.</li>
+  <li><code>&lt;head&gt;</code>: Contains meta information, title, and links to styles/scripts.</li>
+  <li><code>&lt;meta charset="UTF-8"&gt;</code>: Sets the character encoding to UTF-8.</li>
+  <li><code>&lt;title&gt;</code>: Sets the text shown on the browser tab.</li>
+  <li><code>&lt;body&gt;</code>: Contains all the visible content.</li>
+</ul>
+
+<h2>Writing Your First Webpage</h2>
+<p>Let's write the above code and save it as <code>index.html</code>:</p>
+
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My First Webpage&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Welcome to My Site&lt;/h1&gt;
+    &lt;p&gt;This is the first paragraph on my webpage.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+<p>Open this file in any web browser to see your first webpage!</p>
+
+<h2>HTML Elements, Tags, and Attributes</h2>
+<p>HTML is made up of elements, which have opening and closing <em>tags</em>, like <code>&lt;h1&gt;</code> and <code>&lt;/h1&gt;</code>. Elements can have <em>attributes</em> providing additional info.</p>
+
+<p>Example:</p>
+<pre><code>&lt;a href="https://www.example.com" target="_blank"&gt;Visit Example&lt;/a&gt;</code></pre>
+
+<p>This is an anchor (<code>&lt;a&gt;</code>) element with two attributes:</p>
+<ul>
+  <li><code>href</code>: The URL to navigate to.</li>
+  <li><code>target="_blank"</code>: Opens the link in a new tab.</li>
+</ul>
+
+<h2>Common HTML Elements</h2>
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead style="background-color: #2c3e50; color: white;">
+    <tr><th>Element</th><th>Description</th><th>Example</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><code>&lt;h1&gt; - &lt;h6&gt;</code></td><td>Headings (from largest to smallest)</td><td><code>&lt;h1&gt;Main Title&lt;/h1&gt;</code></td></tr>
+    <tr><td><code>&lt;p&gt;</code></td><td>Paragraph of text</td><td><code>&lt;p&gt;Hello world!&lt;/p&gt;</code></td></tr>
+    <tr><td><code>&lt;a&gt;</code></td><td>Hyperlink</td><td><code>&lt;a href="#"&gt;Click me&lt;/a&gt;</code></td></tr>
+    <tr><td><code>&lt;img&gt;</code></td><td>Image (self-closing)</td><td><code>&lt;img src="img.jpg" alt="description" /&gt;</code></td></tr>
+    <tr><td><code>&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;</code></td><td>Unordered/Ordered Lists and List Items</td><td><code>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</code></td></tr>
+    <tr><td><code>&lt;div&gt;</code></td><td>Division/Section (block-level container)</td><td><code>&lt;div&gt;Content&lt;/div&gt;</code></td></tr>
+    <tr><td><code>&lt;span&gt;</code></td><td>Inline container for styling or grouping</td><td><code>&lt;span&gt;Text&lt;/span&gt;</code></td></tr>
+  </tbody>
+</table>
+
+<h2>Best Practices for Writing HTML</h2>
+<ul>
+  <li>Always use semantic elements to improve accessibility and SEO.</li>
+  <li>Indent nested elements for readability.</li>
+  <li>Use lowercase for tags and attributes (HTML is case-insensitive but lowercase is standard).</li>
+  <li>Always include the <code>alt</code> attribute for images.</li>
+  <li>Use meaningful link text rather than "click here".</li>
+</ul>
+
+<h2>Summary</h2>
+<p>In this first part, you learned what HTML is, its role, the basic document structure, key elements, and best practices.</p>
+<p>Next, we will dive deeper into HTML elements, attributes, forms, tables, and semantic HTML in Part 2.</p>
+
+<hr />
+<p style="text-align: center; font-style: italic;">End of Part 1</p>
+
+</body>
+</html>
